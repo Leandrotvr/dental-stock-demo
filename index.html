@@ -309,8 +309,8 @@ function lock(txt){
   $("#dLock").showModal();
 }
 function contact(){
-  const msg=encodeURIComponent("Hola! Probé la demo de DentalStock y me interesa la versión completa para mi consultorio.");
-  window.open("https://wa.me/5493777416857?text="+msg,"_blank","noopener");
+  lock("¡Gracias por probar la demo!");
+  $("#pLock").textContent="Escribinos y armamos la versión completa a la medida de tu consultorio.";
 }
 
 $("#btnAdd").onclick=()=>{ if(S.prods.length>=LIMIT)return lock("Productos ilimitados"); openProd(); };
